@@ -2,6 +2,6 @@ POST http://localhost:3001/api/notes
 Content-Type: application/json
 
 {
-    "content": "Tana Rain is hot",
+    "content": "Tana Rain is beautiful",
     "important": true
 }

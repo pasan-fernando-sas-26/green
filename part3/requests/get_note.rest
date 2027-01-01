@@ -1,0 +1,1 @@
+GET http://localhost:3001/api/notes/6b376f1b886d464e741fc3a4
